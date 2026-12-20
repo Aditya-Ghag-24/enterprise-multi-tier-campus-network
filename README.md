@@ -1,5 +1,8 @@
 # Enterprise Multi-Tier Campus Network (Cisco Modeling Labs)
 
+<img width="1004" height="370" alt="Screenshot 2026-12-20 at 3 19 27 PM" src="https://github.com/user-attachments/assets/c994daaf-0b4c-4a92-8004-782add7da734" />
+
+
 A 5-node hierarchical enterprise campus network deployed in **Cisco Modeling Labs (CML)** demonstrating automated VLAN propagation (**VTPv2**), Layer 2 trunk and DTP hardening, **VLSM** addressing, hybrid inter-VLAN routing (**SVIs + Router-on-a-Stick**), and static transit routing between campus and branch subnets.
 
 ## Architecture & Topology
